@@ -2,7 +2,7 @@
 <h2> Nama : Fais Base Febrian </h2>
 <h2> NIM  : 4524210033 </h2>
 
-<h3> ("Visualisati takaran minuman teh") </h3>
+<h3> ("Visualisasi takaran minuman teh") </h3>
 <p> Sebuah checklist yang diisi ([x]) untuk setiap fitur yang berhasil diimplementasikan:</p>
 
 - [x] Repositori GitHub sudah dibuat
