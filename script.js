@@ -1,4 +1,4 @@
-console.log("Script nya aman!");
+console.log("✅ Script berhasil terhubung!");
 
 // Pilih elemen input
 const inputJenisTeh = document.querySelector('#jenis-teh');
@@ -17,41 +17,42 @@ const sugarLevel = document.querySelector('#sugar-level');
 const iceLevel = document.querySelector('#ice-level');
 const cup = document.querySelector('#cup');
 
-// jenis teh
+// Update teh
 inputJenisTeh.addEventListener('input', function() {
-    const nilai = inputJenisTeh.value;
+    const val = inputJenisTeh.value;
     const text = inputJenisTeh.options[inputJenisTeh.selectedIndex].text;
     previewJenis.textContent = text;
 
-    teaLiquid.className = 'tea-liquid ' + nilai;
+    teaLiquid.className = 'tea-liquid ' + val;
 });
 
-// level gula
+// Update gula
 inputLevelGula.addEventListener('input', function() {
-    const nilai = inputLevelGula.value;
+    const val = inputLevelGula.value;
     const text = inputLevelGula.options[inputLevelGula.selectedIndex].text;
     previewGula.textContent = `Level Gula: ${text}`;
 
-    sugarLevel.className = 'sugar-level ' + nilai;
+    sugarLevel.className = 'sugar-level ' + val;
 });
 
-// ukuran cup
+// Update cup
 inputSizeCup.addEventListener('input', function() {
-    const nilai = inputSizeCup.value;
+    const val = inputSizeCup.value;
     const text = inputSizeCup.options[inputSizeCup.selectedIndex].text;
     previewSize.textContent = `Ukuran: ${text}`;
 
-    cup.className = 'cup ' + nilai;
+    cup.className = 'cup ' + val;
 });
 
-// level es
+// Update es
 inputLevelEs.addEventListener('input', function() {
-    const nilai = inputLevelEs.value;
+    const val = inputLevelEs.value;
     const text = inputLevelEs.options[inputLevelEs.selectedIndex].text;
     previewEs.textContent = `Level Es: ${text}`;
 
-    iceLevel.className = 'ice-level ' + nilai;
+    iceLevel.className = 'ice-level ' + val;
 });
+
 
 document.addEventListener('DOMContentLoaded', () => {
     inputJenisTeh.dispatchEvent(new Event("input"));
