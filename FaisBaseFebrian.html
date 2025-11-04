@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Tea Order Visualizer - Live Preview Generator</title>
+</head>
+<body>
+    <header>
+        <h1>Visualizer Kreasi Teh</h1>
+        <h2>Buat dan lihat teh kamu secara langsung</h2>
+        <logo>
+            <img src="Logo-teh.png" alt="Logo" class="logo" />
+        <logo>
+    </header>
+    
+    <main>
+        <form id="tea-form">
+            <h2>Kreasikan Teh Dengan Gaya Kamu</h2>
+            
+            <div class="form-group">
+                <label for="jenis-teh">Jenis Teh:</label>
+                <select id="jenis-teh" name="jenis-teh">
+                    <option value="green">Teh Hijau</option>
+                    <option value="black">Teh Hitam</option>
+                    <option value="oolong">Teh Oolong</option>
+                    <option value="white">Teh Putih</option>
+                    <option value="herbal">Teh Herbal</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="level-gula">Level Gula:</label>
+                <select id="level-gula" name="level-gula">
+                    <option value="no">Tanpa Gula</option>
+                    <option value="less">Sedikit Gula</option>
+                    <option value="normal" selected>Normal</option>
+                    <option value="extra">Extra Gula</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="level-es">Level Es:</label>
+                <select id="level-es" name="level-es">
+                    <option value="no">Tanpa Es</option>
+                    <option value="less">Sedikit Es</option>
+                    <option value="normal" selected>Normal</option>
+                    <option value="extra">Extra Es</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="size-cup">Ukuran Cup:</label>
+                <select id="size-cup" name="size-cup">
+                    <option value="small">Small (250ml)</option>
+                    <option value="medium" selected>Medium (350ml)</option>
+                    <option value="large">Large (500ml)</option>
+                </select>
+            </div>
+        </form>
+        
+        <section id="preview-area">
+            <h2>Pratinjau Kreasi Teh Kamu</h2>
+            <div class="tea-preview">
+                <div class="cup-container">
+                    <div id="cup" class="cup medium">
+                        <div id="tea-liquid" class="tea-liquid green"></div>
+                        <div id="sugar-level" class="sugar-level normal"></div>
+                        <div id="ice-level" class="ice-level normal"></div>
+                    </div>
+                </div>
+                <div id="preview-details" class="preview-details">
+                    <h3 id="preview-jenis">Teh Hijau</h3>
+                    <p id="preview-gula">Level Gula: Normal</p>
+                    <p id="preview-es">Level Es: Normal</p>
+                    <p id="preview-size">Ukuran: Medium (350ml)</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p> Dibuat Oleh Base Untuk UTS Desain Web</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

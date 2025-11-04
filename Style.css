@@ -1,0 +1,238 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+    padding: 1rem;
+}
+
+header {
+    text-align: right;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    background-color: #8BC34A;
+    color: white;
+    border-radius: 0.5rem;
+}
+
+header h1 {
+    font-size: clamp(1.5rem, 4rem, 2.5rem);
+    margin-bottom: 0.5rem;
+}
+
+.logo {
+    padding: 1rem;
+    width: 100px;
+    height: 100px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+form {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+form h2 {
+    margin-bottom: 1rem;
+    color: #4CAF50;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 0.5rem;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+select, input[type="file"] {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 0.25rem;
+    font-size: 1rem;
+}
+
+#preview-area {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#preview-area h2 {
+    margin-bottom: 1rem;
+    color: #4CAF50;
+    border-bottom: 2px solid #4CAF50;
+    padding-bottom: 0.5rem;
+}
+
+.tea-preview {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.cup-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+}
+
+.cup {
+    position: relative;
+    border: 3px solid #795548;
+    border-top: none;
+    border-radius: 0 0 1.5rem 1.5rem;
+    overflow: hidden;
+}
+
+.cup.small {
+    width: 80px;
+    height: 100px;
+}
+
+.cup.medium {
+    width: 100px;
+    height: 120px;
+}
+
+.cup.large {
+    width: 120px;
+    height: 150px;
+}
+
+.tea-liquid {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    transition: height 0.3s ease;
+}
+
+.tea-liquid.green {
+    background-color: #8BC34A;
+    height: 90%;
+}
+
+.tea-liquid.black {
+    background-color: #5D4037;
+    height: 90%;
+}
+
+.tea-liquid.oolong {
+    background-color: #ffa787;
+    height: 90%;
+}
+
+.tea-liquid.white {
+    background-color: #fff7b3;
+    height: 90%;
+}
+
+.tea-liquid.herbal {
+    background-color: #FF9800;
+    height: 90%;
+}
+
+.sugar-level {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgba(236, 254, 255, 0.7);
+    transition: height 0.3s ease;
+}
+
+.sugar-level.no {
+    height: 0%;
+}
+
+.sugar-level.less {
+    height: 30%;
+}
+
+.sugar-level.normal {
+    height: 50%;
+}
+
+.sugar-level.extra {
+    height: 70%;
+}
+
+.preview-details {
+    text-align: center;
+}
+
+.preview-details h3 {
+    margin-bottom: 0.5rem;
+    color: #4CAF50;
+}
+
+.ice-level {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: rgb(255, 255, 255);
+    transition: height 0.3s ease;
+}
+
+.ice-level.no {
+    height: 0%;
+}
+
+.ice-level.less {
+    height: 10%;
+}
+
+.ice-level.normal {
+    height: 30%;
+}
+
+.ice-level.extra {
+    height: 50%;
+}
+
+footer {
+    text-align: center;
+    margin-top: 2rem;
+    padding: 1rem;
+    background-color: #8BC34A;
+    color: white;
+    border-radius: 0.5rem;
+}
+
+/* Desktop Layout */
+@media (min-width: 768px) {
+    main {
+        flex-direction: row;
+    }
+    
+    form {
+        flex: 1;
+    }
+    
+    #preview-area {
+        flex: 1;
+    }
+}
