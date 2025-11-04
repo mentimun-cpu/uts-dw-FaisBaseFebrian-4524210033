@@ -121,7 +121,7 @@ select, input[type="file"] {
     height: 150px;
 }
 
-.tea {
+.tea-liquid {
     position: absolute;
     bottom: 0;
     left: 0;
@@ -129,32 +129,32 @@ select, input[type="file"] {
     transition: height 0.3s ease;
 }
 
-.tea.green {
+.tea-liquid.green {
     background-color: #8BC34A;
     height: 90%;
 }
 
-.tea.black {
+.tea-liquid.black {
     background-color: #5D4037;
     height: 90%;
 }
 
-.tea.oolong {
+.tea-liquid.oolong {
     background-color: #ffa787;
     height: 90%;
 }
 
-.tea.white {
+.tea-liquid.white {
     background-color: #fff7b3;
     height: 90%;
 }
 
-.tea.herbal {
+.tea-liquid.herbal {
     background-color: #FF9800;
     height: 90%;
 }
 
-.sugar {
+.sugar-level {
     position: absolute;
     bottom: 0;
     left: 0;
@@ -163,19 +163,19 @@ select, input[type="file"] {
     transition: height 0.3s ease;
 }
 
-.sugar.no {
+.sugar-level.no {
     height: 0%;
 }
 
-.sugar.less {
+.sugar-level.less {
     height: 30%;
 }
 
-.sugar.normal {
+.sugar-level.normal {
     height: 50%;
 }
 
-.sugar.extra {
+.sugar-level.extra {
     height: 70%;
 }
 
@@ -188,7 +188,7 @@ select, input[type="file"] {
     color: #4CAF50;
 }
 
-.ice {
+.ice-level {
     position: absolute;
     bottom: 0;
     left: 0;
@@ -197,19 +197,19 @@ select, input[type="file"] {
     transition: height 0.3s ease;
 }
 
-.ice.no {
+.ice-level.no {
     height: 0%;
 }
 
-.ice.less {
+.ice-level.less {
     height: 10%;
 }
 
-.ice.normal {
+.ice-level.normal {
     height: 30%;
 }
 
-.ice.extra {
+.ice-level.extra {
     height: 50%;
 }
 
